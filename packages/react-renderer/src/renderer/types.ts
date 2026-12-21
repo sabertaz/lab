@@ -13,6 +13,7 @@ type Container = Document | DocumentFragment | Element
 type Instance = Element
 type TextInstance = Text
 
+type ActivityInstance = any
 type SuspenseInstance = any
 type HydratableInstance = any
 type PublicInstance = any
@@ -22,6 +23,14 @@ type _ChildSet = any
 type TimeoutHandle = any
 type NoTimeout = number
 type TransitionStatus = any
+type FragmentInstance = any
+
+type RendererInstance = any
+type RendererTextInstance = any
+type HydrationOptions = any
+type FormInstance = any
+type ViewTransitionInstance = any
+type StyleInstance = any
 
 type HostConfig = _HostConfig<
   Type,
@@ -29,6 +38,7 @@ type HostConfig = _HostConfig<
   Container,
   Instance,
   TextInstance,
+  ActivityInstance,
   SuspenseInstance,
   HydratableInstance,
   PublicInstance,
@@ -37,7 +47,14 @@ type HostConfig = _HostConfig<
   _ChildSet,
   TimeoutHandle,
   NoTimeout,
-  TransitionStatus
+  TransitionStatus,
+  RendererInstance,
+  RendererTextInstance,
+  HydrationOptions,
+  FormInstance,
+  ViewTransitionInstance,
+  StyleInstance,
+  FragmentInstance
 >
 
 export type {

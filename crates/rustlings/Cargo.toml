@@ -7,11 +7,11 @@ edition = "2021"
 [dependencies]
 argh = "0.1.19"
 indicatif = "0.18.6"
-console = "0.16.4"
+console = "0.16.8"
 notify = "9.0.1"
-toml = "1.1.3"
-regex = "1.13.1"
-serde = {version = "1.0.229", features = ["derive"]}
+toml = "1.2.3"
+regex = "1.13.2"
+serde = {version = "1.0.230", features = ["derive"]}
 
 [[bin]]
 name = "rustlings"
@@ -20,4 +20,4 @@ path = "src/main.rs"
 [dev-dependencies]
 assert_cmd = "2.2.2"
 predicates = "3.1.4"
-glob = "0.3.3"
+glob = "0.3.4"

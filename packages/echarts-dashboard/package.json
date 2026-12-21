@@ -10,20 +10,20 @@
     "lint": "vue-tsc -b"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@vueuse/core": "^15.1.0",
     "echarts": "^6.1.0",
     "echarts-wordcloud": "^2.1.0",
-    "tailwindcss": "^4.3.3",
-    "vue": "^3.5.40",
-    "vue-echarts": "^8.0.1"
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.48",
+    "vue-echarts": "^8.4.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.8",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "typescript": "^6.0.3",
-    "vite": "^8.1.5",
-    "vue-tsc": "^3.3.7"
+    "vite": "^8.4.4",
+    "vue-tsc": "^3.4.4"
   }
 }

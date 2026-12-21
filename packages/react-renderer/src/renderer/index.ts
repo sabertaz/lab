@@ -17,18 +17,19 @@ const Renderer = {
         true,
         null,
         '',
-        (error: Error) => {
+        (error: unknown) => {
           console.error(error)
         },
-        (error: Error) => {
+        (error: unknown) => {
           console.error(error)
         },
-        (error: Error) => {
+        (error: unknown) => {
           console.error(error)
         },
         () => {
           // Default transition indicator callback
         },
+        null,
       )
 
       root.render = function (element: ReactElement) {

@@ -4,11 +4,11 @@ version = "0.1.0"
 description = "Build GPT from scratch"
 readme = "README.md"
 requires-python = ">=3.14.6,<3.15.0"
-dependencies = ["numpy>=2.4.6", "torch>=2.15.0"]
+dependencies = ["numpy>=2.5.5", "torch>=2.15.0"]
 
 [project.scripts]
 nano-gpt = "nano_gpt:main"
 
 [build-system]
-requires = ["uv_build>=0.11.23,<0.12.0"]
+requires = ["uv_build>=0.14.0,<0.14.1"]
 build-backend = "uv_build"
