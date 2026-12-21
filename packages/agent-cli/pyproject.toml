@@ -4,19 +4,19 @@ version = "0.1.0"
 description = "Minimal Claude Code with rich tools, task planning, subagent orchestration, and skill system support."
 readme = "README.md"
 authors = [{ name = "sabertaz", email = "sabertazimi@gmail.com" }]
-requires-python = ">=3.14.6,<3.15.0"
+requires-python = ">=3.15.3,<3.15.4"
 dependencies = [
   "anthropic>=2.23.0",
-  "ddgs>=9.14.4",
-  "httpx>=0.28.1",
-  "langchain>=1.5.2",
-  "langchain-openai>=1.8.5",
-  "langgraph>=1.2.24",
-  "markdownify>=1.2.2",
-  "pydantic>=2.13.4",
-  "python-dotenv>=1.2.2",
+  "ddgs>=9.16.1",
+  "httpx>=0.29.0",
+  "langchain>=1.7.0",
+  "langchain-openai>=1.8.11",
+  "langgraph>=1.3.5",
+  "markdownify>=1.2.4",
+  "pydantic>=2.14.4",
+  "python-dotenv>=1.2.4",
   "rich>=15.0.0",
-  "textual>=8.2.7",
+  "textual>=8.2.8",
   "textual-autocomplete>=4.0.6",
 ]
 
@@ -25,5 +25,5 @@ agent-cli = "agent_cli:main"
 ac = "agent_cli:main"
 
 [build-system]
-requires = ["uv_build>=0.11.23,<0.12.0"]
+requires = ["uv_build>=0.14.0,<0.14.1"]
 build-backend = "uv_build"
