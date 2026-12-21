@@ -23,7 +23,7 @@
     "@dg-scripts/eslint-config": "^6.3.0",
     "@dg-scripts/stylelint-config": "^6.3.0",
     "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^24.13.3",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.0.8",
     "eslint": "^10.7.0",
     "prettier": "^3.9.5",
