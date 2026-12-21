@@ -20,8 +20,8 @@
     "vuex": "^4.1.0"
   },
   "devDependencies": {
-    "@dg-scripts/eslint-config": "^6.2.0",
-    "@dg-scripts/stylelint-config": "^6.2.0",
+    "@dg-scripts/eslint-config": "^6.3.0",
+    "@dg-scripts/stylelint-config": "^6.3.0",
     "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^24.13.3",
     "@vitejs/plugin-vue": "^6.0.8",

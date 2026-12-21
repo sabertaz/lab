@@ -43,8 +43,8 @@
     "release": "lerna version --force-publish --sign-git-commit --sign-git-tag"
   },
   "devDependencies": {
-    "@dg-scripts/eslint-config": "^6.2.0",
-    "@dg-scripts/stylelint-config": "^6.2.0",
+    "@dg-scripts/eslint-config": "^6.3.0",
+    "@dg-scripts/stylelint-config": "^6.3.0",
     "@types/node": "^24.13.3",
     "eslint": "^10.7.0",
     "lerna": "^9.0.7",
