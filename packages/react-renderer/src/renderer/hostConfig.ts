@@ -31,6 +31,12 @@ function createHostContext(svg: boolean) {
 }
 
 const hostConfig: HostConfig = {
+  rendererVersion: '3.4.0',
+  rendererPackageName: '@lab/react-renderer',
+  extraDevToolsConfig: null,
+  bindToConsole(_methodName: string, _args: unknown[], _badgeName: string) {
+    return () => undefined
+  },
   createInstance(
     type: Type,
     props: Props,
@@ -109,7 +115,6 @@ const hostConfig: HostConfig = {
     _instance: Instance,
     _type: Type,
     _props: Props,
-    _rootContainer: Container,
     _hostContext: HostContext,
   ): boolean {
     return false
@@ -149,7 +154,7 @@ const hostConfig: HostConfig = {
   resetTextContent(instance: Instance): void {
     instance.textContent = ''
   },
-  getRootHostContext(rootContainer: Container): HostContext | null {
+  getRootHostContext(rootContainer: Container): HostContext {
     return isSVGType(rootContainer.nodeName)
       ? createHostContext(true)
       : createHostContext(false)
@@ -157,7 +162,6 @@ const hostConfig: HostConfig = {
   getChildHostContext(
     parentHostContext: HostContext,
     type: Type,
-    _rootContainer: Container,
   ): HostContext {
     return isSVGType(type) ? createHostContext(true) : parentHostContext
   },
@@ -220,11 +224,37 @@ const hostConfig: HostConfig = {
   maySuspendCommit(_type: Type, _props: Props): boolean {
     return false
   },
-  preloadInstance(_type: Type, _props: Props): boolean {
+  maySuspendCommitOnUpdate(
+    _type: Type,
+    _oldProps: Props,
+    _newProps: Props,
+  ): boolean {
+    return false
+  },
+  maySuspendCommitInSyncRender(_type: Type, _props: Props): boolean {
+    return false
+  },
+  preloadInstance(
+    _instance: Element,
+    _type: Type,
+    _props: Props,
+  ): boolean {
     return true
   },
   startSuspendingCommit(): void {},
-  suspendInstance(_type: Type, _props: Props): void {},
+  suspendOnActiveViewTransition(
+    _state: any,
+    _rootContainer: Container,
+  ): void {},
+  suspendInstance(
+    _state: any,
+    _instance: Element,
+    _type: Type,
+    _props: Props,
+  ): void {},
+  getSuspendedCommitReason(_state: any, _rootContainer: Container): null {
+    return null
+  },
   waitForCommitToBeReady(): null {
     return null
   },
