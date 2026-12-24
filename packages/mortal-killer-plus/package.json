@@ -1,0 +1,19 @@
+{
+  "name": "mortal-killer-plus",
+  "type": "module",
+  "version": "3.4.0",
+  "private": true,
+  "author": "Sabertaz <sabertazimi@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4",
+    "vite-plugin-monkey": "^8.1.1"
+  }
+}

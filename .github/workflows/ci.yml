@@ -118,6 +118,13 @@ jobs:
         with:
           name: dist
           path: dist
+      - name: Archive userscript artifacts
+        uses: actions/upload-artifact@v7
+        if: ${{ matrix.node-version == 'lts/*' && matrix.os == 'ubuntu-latest' && matrix.architecture == 'x64' }}
+        with:
+          name: userscripts
+          path: packages/*/dist/*.user.js
+          if-no-files-found: error
 
   python-lint:
     name: Python Lint
@@ -395,6 +402,8 @@ jobs:
     name: Publish
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     needs:
       - web-lint
       - web-test
@@ -419,8 +428,18 @@ jobs:
           check-latest: true
           architecture: x64
           registry-url: https://registry.npmjs.org/
+      - name: Download userscript artifacts
+        uses: actions/download-artifact@v8
+        with:
+          name: userscripts
+          path: userscripts
       - name: Release to GitHub
         run: |
           npx changelogithub
         env:
           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
+      - name: Upload userscripts to release
+        run: |
+          gh release upload "$GITHUB_REF_NAME" $(find userscripts -name '*.user.js') --clobber
+        env:
+          GH_TOKEN: ${{secrets.GITHUB_TOKEN}}
