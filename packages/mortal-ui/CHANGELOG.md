@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.5.0](https://github.com/sabertaz/lab/compare/v3.4.0...v3.5.0) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** update dependencies (non-major) ([#1019](https://github.com/sabertaz/lab/issues/1019)) ([3495ea0](https://github.com/sabertaz/lab/commit/3495ea0f8e037f58560211e461a67588f66ebcb8))
+- **deps:** update dependencies (non-major) ([#1023](https://github.com/sabertaz/lab/issues/1023)) ([299e6b6](https://github.com/sabertaz/lab/commit/299e6b6d22e2f4d063489dbcd980f7b30ad8e62d))
+- **deps:** update dependencies (non-major) ([#1031](https://github.com/sabertaz/lab/issues/1031)) ([79d9fc0](https://github.com/sabertaz/lab/commit/79d9fc0bec6dcf2db4948791288736a102c5c02e))
+- **deps:** update dependency pinia to v4 ([#1044](https://github.com/sabertaz/lab/issues/1044)) ([7f56e59](https://github.com/sabertaz/lab/commit/7f56e59dd70310c979c404d2996979e7edca44fe))
+- **deps:** update dependency vue-i18n to ^11.4.7 ([#1029](https://github.com/sabertaz/lab/issues/1029)) ([f019d3e](https://github.com/sabertaz/lab/commit/f019d3e11216a13556d1dcbb99ac244946812bf0))
+- **deps:** update node.js to v26 ([#1045](https://github.com/sabertaz/lab/issues/1045)) ([7d500d8](https://github.com/sabertaz/lab/commit/7d500d818e06c288f1b879c859154342cef1381e))
+
 # [3.4.0](https://github.com/sabertazimi/lab/compare/v3.3.0...v3.4.0) (2026-06-08)
 
 ### Bug Fixes

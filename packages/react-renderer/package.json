@@ -1,7 +1,7 @@
 {
   "name": "@lab/react-renderer",
   "type": "module",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "private": true,
   "homepage": "https://lab.tazimi.dev/react-renderer",
   "engines": {

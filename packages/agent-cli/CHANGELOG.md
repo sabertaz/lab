@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.5.0](https://github.com/sabertaz/lab/compare/v3.4.0...v3.5.0) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** update dependencies (non-major) ([#1019](https://github.com/sabertaz/lab/issues/1019)) ([3495ea0](https://github.com/sabertaz/lab/commit/3495ea0f8e037f58560211e461a67588f66ebcb8))
+- **deps:** update dependencies (non-major) ([#1031](https://github.com/sabertaz/lab/issues/1031)) ([79d9fc0](https://github.com/sabertaz/lab/commit/79d9fc0bec6dcf2db4948791288736a102c5c02e))
+- **deps:** update dependency anthropic to v2 ([#1042](https://github.com/sabertaz/lab/issues/1042)) ([cd3dff1](https://github.com/sabertaz/lab/commit/cd3dff18149b90bd57d1dc0b9f35a3ad8e7df4fd))
+
 # [3.4.0](https://github.com/sabertazimi/lab/compare/v3.3.0...v3.4.0) (2026-06-08)
 
 ### Bug Fixes

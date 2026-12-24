@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.5.0](https://github.com/sabertaz/lab/compare/v3.4.0...v3.5.0) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** update dependencies (non-major) ([#1019](https://github.com/sabertaz/lab/issues/1019)) ([3495ea0](https://github.com/sabertaz/lab/commit/3495ea0f8e037f58560211e461a67588f66ebcb8))
+- **deps:** update dependencies (non-major) ([#1023](https://github.com/sabertaz/lab/issues/1023)) ([299e6b6](https://github.com/sabertaz/lab/commit/299e6b6d22e2f4d063489dbcd980f7b30ad8e62d))
+- **deps:** update dependencies (non-major) ([#1031](https://github.com/sabertaz/lab/issues/1031)) ([79d9fc0](https://github.com/sabertaz/lab/commit/79d9fc0bec6dcf2db4948791288736a102c5c02e))
+- **deps:** update rust crate notify to v9 ([#1046](https://github.com/sabertaz/lab/issues/1046)) ([1ed87b2](https://github.com/sabertaz/lab/commit/1ed87b27f58284c5442b24ced751259425b00ef1))
+
 # [3.4.0](https://github.com/sabertazimi/lab/compare/v3.3.0...v3.4.0) (2026-06-08)
 
 ### Bug Fixes

@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.5.0](https://github.com/sabertaz/lab/compare/v3.4.0...v3.5.0) (2026-12-24)
+
+**Note:** Version bump only for package @lab/exercism-hello-world
+
 # [3.4.0](https://github.com/sabertazimi/lab/compare/v3.3.0...v3.4.0) (2026-06-08)
 
 ### Bug Fixes

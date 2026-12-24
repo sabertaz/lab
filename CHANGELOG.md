@@ -3,6 +3,27 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.5.0](https://github.com/sabertaz/lab/compare/v3.4.0...v3.5.0) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** update dependencies (non-major) ([#1019](https://github.com/sabertaz/lab/issues/1019)) ([3495ea0](https://github.com/sabertaz/lab/commit/3495ea0f8e037f58560211e461a67588f66ebcb8))
+- **deps:** update dependencies (non-major) ([#1023](https://github.com/sabertaz/lab/issues/1023)) ([299e6b6](https://github.com/sabertaz/lab/commit/299e6b6d22e2f4d063489dbcd980f7b30ad8e62d))
+- **deps:** update dependencies (non-major) ([#1031](https://github.com/sabertaz/lab/issues/1031)) ([79d9fc0](https://github.com/sabertaz/lab/commit/79d9fc0bec6dcf2db4948791288736a102c5c02e))
+- **deps:** update dependency @vueuse/core to v15 ([#1041](https://github.com/sabertaz/lab/issues/1041)) ([c99c4a0](https://github.com/sabertaz/lab/commit/c99c4a05056717a77fba56702f6b2d92bce63a19))
+- **deps:** update dependency anthropic to v2 ([#1042](https://github.com/sabertaz/lab/issues/1042)) ([cd3dff1](https://github.com/sabertaz/lab/commit/cd3dff18149b90bd57d1dc0b9f35a3ad8e7df4fd))
+- **deps:** update dependency motion to v15 ([#1043](https://github.com/sabertaz/lab/issues/1043)) ([bae023b](https://github.com/sabertaz/lab/commit/bae023b9994178432751d2a932e7400751773a95))
+- **deps:** update dependency nanoid to v6 ([#1028](https://github.com/sabertaz/lab/issues/1028)) ([79ee29f](https://github.com/sabertaz/lab/commit/79ee29f7a1c16db6b619ad6386b13d4825da4dd4))
+- **deps:** update dependency pinia to v4 ([#1044](https://github.com/sabertaz/lab/issues/1044)) ([7f56e59](https://github.com/sabertaz/lab/commit/7f56e59dd70310c979c404d2996979e7edca44fe))
+- **deps:** update dependency vue-i18n to ^11.4.7 ([#1029](https://github.com/sabertaz/lab/issues/1029)) ([f019d3e](https://github.com/sabertaz/lab/commit/f019d3e11216a13556d1dcbb99ac244946812bf0))
+- **deps:** update node.js to v26 ([#1045](https://github.com/sabertaz/lab/issues/1045)) ([7d500d8](https://github.com/sabertaz/lab/commit/7d500d818e06c288f1b879c859154342cef1381e))
+- **deps:** update react-router monorepo to v8 ([#1021](https://github.com/sabertaz/lab/issues/1021)) ([39ffdfb](https://github.com/sabertaz/lab/commit/39ffdfb262b95ff472eed48c258a188b1d054bcb))
+- **deps:** update rust crate notify to v9 ([#1046](https://github.com/sabertaz/lab/issues/1046)) ([1ed87b2](https://github.com/sabertaz/lab/commit/1ed87b27f58284c5442b24ced751259425b00ef1))
+
+### Features
+
+- **web:** add userscript and release it on tags ([7d3b0b3](https://github.com/sabertaz/lab/commit/7d3b0b3246def5ef33ddfdae2b49569aea334efa))
+
 # [3.4.0](https://github.com/sabertazimi/lab/compare/v3.3.0...v3.4.0) (2026-06-08)
 
 ### Bug Fixes
